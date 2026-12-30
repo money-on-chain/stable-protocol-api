@@ -1,5 +1,9 @@
 # Stable Protocol API
 
+## DEPRECATED
+
+use stable protocol api v3 instead of this
+
 API list operations of the users dapp. This is a requirement for [stable-protocol-interface](https://github.com/money-on-chain/stable-protocol-interface), this service list operations of the users.
 
 ### Usage
